@@ -36,10 +36,9 @@ scripts/
 2. Set API credentials via environment variables (never hard-code):
    ```bash
    export OPENAI_API_KEY=...
-   export GEMINI_API_KEY=...
    ```
 3. Python 3.10; install dependencies (`pip install -r requirements.txt`). Analysis uses SciPy and statsmodels.
-4. Run `scripts/generation` → `scripts/evaluation` → `scripts/analysis` → `scripts/figures`.
+4. Run `scripts/generation` → `scripts/evaluation` → `scripts/analysis` (the figure scripts `plot_reader_fig2.py` and `plot_autoeval_fig3.py` are in `scripts/analysis`).
 
 ## Privacy and ethics
 
